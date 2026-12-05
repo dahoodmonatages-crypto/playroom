@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PLAYROOM — a browser-style gaming portal" />
+  <title>PLAYROOM</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%237c5cfc'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='system-ui'%3EP%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <div class="logo" id="site-logo">P</div>
+        <span class="brand-name" id="site-name">PLAYROOM</span>
+        <button type="button" id="sidebar-toggle" class="icon-btn" title="Collapse sidebar" aria-label="Collapse sidebar">‹</button>
+      </div>
+      <nav class="sidebar-nav">
+        <button type="button" class="nav-item active" data-view="home"><span class="nav-icon">⌂</span><span class="nav-label">Home</span></button>
+        <button type="button" class="nav-item" data-view="games"><span class="nav-icon">▶</span><span class="nav-label">Games</span></button>
+        <button type="button" class="nav-item" data-view="apps"><span class="nav-icon">▦</span><span class="nav-label">Apps</span></button>
+        <button type="button" class="nav-item" data-view="streaming"><span class="nav-icon">◉</span><span class="nav-label">Streaming</span></button>
+        <button type="button" class="nav-item" data-view="favorites"><span class="nav-icon">★</span><span class="nav-label">Favorites</span></button>
+        <button type="button" class="nav-item" data-view="recent"><span class="nav-icon">◷</span><span class="nav-label">Recent</span></button>
+        <div class="nav-divider"></div>
+        <button type="button" class="nav-item" data-view="settings"><span class="nav-icon">⚙</span><span class="nav-label">Settings</span></button>
+        <button type="button" class="nav-item" data-view="customize"><span class="nav-icon">✎</span><span class="nav-label">Customize</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="music-mini" id="music-mini">
+          <button type="button" id="music-toggle" class="icon-btn" title="Play / pause">▶</button>
+          <input type="range" id="music-volume" min="0" max="1" step="0.05" value="0.3" title="Volume" />
+          <button type="button" id="music-mute" class="icon-btn" title="Mute">🔊</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main column -->
+    <div class="main-column">
+      <!-- Browser chrome -->
+      <header class="browser-bar">
+        <div class="browser-controls">
+          <button type="button" id="btn-back" class="icon-btn" title="Back" disabled>←</button>
+          <button type="button" id="btn-forward" class="icon-btn" title="Forward" disabled>→</button>
+          <button type="button" id="btn-refresh" class="icon-btn" title="Refresh">↻</button>
+          <button type="button" id="btn-home" class="icon-btn" title="Home">⌂</button>
+        </div>
+        <div class="address-wrap">
+          <input type="text" id="address-bar" class="address-bar" placeholder="playroom://home" readonly />
+          <span id="page-title" class="page-title">Home</span>
+        </div>
+        <div class="browser-actions">
+          <button type="button" id="btn-new-tab" class="icon-btn" title="Open current in new browser tab">↗</button>
+          <button type="button" id="btn-fullscreen" class="icon-btn" title="Fullscreen">⛶</button>
+        </div>
+      </header>
+
+      <!-- Tab strip -->
+      <div class="tab-strip" id="tab-strip">
+        <div class="tabs" id="tabs"></div>
+        <button type="button" id="btn-add-tab" class="tab-add" title="New home tab">+</button>
+      </div>
+
+      <!-- Content area: views + player frames -->
+      <main class="content" id="content">
+        <!-- Dashboard views (home, games, etc.) live here when active tab is a view -->
+        <div id="view-root" class="view-root">
+          <!-- Home -->
+          <section id="view-home" class="view active">
+            <div class="hero">
+              <h1>Welcome to <span id="hero-name">PLAYROOM</span></h1>
+              <p>Open games and sites in tabs — like a mini browser built for play.</p>
+              <div class="search-row">
+                <input type="search" id="global-search" placeholder="Search games, apps…" autocomplete="off" />
+              </div>
+            </div>
+            <div class="section-block">
+              <h2>Quick launch</h2>
+              <div class="tile-grid" id="home-quick"></div>
+            </div>
+            <div class="section-block">
+              <h2>Categories</h2>
+              <div class="category-chips" id="home-categories"></div>
+            </div>
+            <div class="section-block">
+              <h2>Recently opened</h2>
+              <div class="tile-grid" id="home-recent"></div>
+            </div>
+          </section>
+
+          <!-- Games -->
+          <section id="view-games" class="view">
+            <div class="view-header">
+              <h1>Games</h1>
+              <div class="filters">
+                <select id="category-filter">
+                  <option value="all">All categories</option>
+                </select>
+                <input type="search" id="games-search" placeholder="Filter games…" />
+              </div>
+            </div>
+            <div class="tile-grid" id="games-grid"></div>
+          </section>
+
+          <!-- Apps -->
+          <section id="view-apps" class="view">
+            <div class="view-header"><h1>Apps</h1></div>
+            <p class="hint">School and productivity tools. Many block embedding — those open in a new tab.</p>
+            <div class="tile-grid" id="apps-grid"></div>
+          </section>
+
+          <!-- Streaming -->
+          <section id="view-streaming" class="view">
+            <div class="view-header"><h1>Streaming</h1></div>
+            <p class="hint">Services that disallow iframes open externally with a clear message.</p>
+            <div class="tile-grid" id="streaming-grid"></div>
+          </section>
+
+          <!-- Favorites -->
+          <section id="view-favorites" class="view">
+            <div class="view-header"><h1>Favorites</h1></div>
+            <div class="tile-grid" id="favorites-grid"></div>
+            <p class="empty-msg" id="favorites-empty">No favorites yet. Star a game from the library.</p>
+          </section>
+
+          <!-- Recent -->
+          <section id="view-recent" class="view">
+            <div class="view-header">
+              <h1>Recently opened</h1>
+              <button type="button" id="clear-recent" class="text-btn">Clear</button>
+            </div>
+            <div class="tile-grid" id="recent-grid"></div>
+          </section>
+
+          <!-- Settings -->
+          <section id="view-settings" class="view">
+            <div class="view-header"><h1>Settings</h1></div>
+            <div class="settings-panel">
+              <label class="setting-row">
+                <span>Click sounds</span>
+                <input type="checkbox" id="set-click-sound" checked />
+              </label>
+              <label class="setting-row">
+                <span>Hover sounds</span>
+                <input type="checkbox" id="set-hover-sound" />
+              </label>
+              <label class="setting-row">
+                <span>Particles</span>
+                <input type="checkbox" id="set-particles" />
+              </label>
+              <div class="setting-row">
+                <span>Accent color</span>
+                <input type="color" id="set-accent" value="#7c5cfc" />
+              </div>
+              <div class="setting-row actions">
+                <button type="button" id="btn-export" class="btn">Export setup</button>
+                <button type="button" id="btn-import" class="btn">Import setup</button>
+                <input type="file" id="import-file" accept="application/json,.json" hidden />
+                <button type="button" id="btn-reset" class="btn danger">Reset all</button>
+              </div>
+              <p class="hint">Settings, favorites, and recent items are saved in this browser (localStorage).</p>
+            </div>
+          </section>
+
+          <!-- Customize -->
+          <section id="view-customize" class="view">
+            <div class="view-header"><h1>Customize</h1></div>
+            <div class="settings-panel">
+              <div class="setting-row">
+                <span>Site name</span>
+                <input type="text" id="set-sitename" maxlength="24" value="PLAYROOM" />
+              </div>
+              <div class="setting-row">
+                <span>Tile shape</span>
+                <select id="set-tile-shape">
+                  <option value="rounded">Rounded</option>
+                  <option value="square">Square</option>
+                  <option value="compact">Compact</option>
+                </select>
+              </div>
+              <div class="setting-row">
+                <span>Wallpaper</span>
+                <input type="file" id="set-wallpaper" accept="image/*" />
+                <button type="button" id="clear-wallpaper" class="text-btn">Clear</button>
+              </div>
+              <div class="setting-row">
+                <span>Custom music (MP3/OGG)</span>
+                <input type="file" id="set-music" accept="audio/*" />
+              </div>
+              <div class="setting-row">
+                <span>Add custom shortcut</span>
+              </div>
+              <div class="custom-shortcut-form">
+                <input type="text" id="cs-name" placeholder="Name" />
+                <input type="url" id="cs-url" placeholder="https://…" />
+                <select id="cs-method">
+                  <option value="iframe">Try iframe</option>
+                  <option value="external">Open externally</option>
+                </select>
+                <button type="button" id="cs-add" class="btn">Add</button>
+              </div>
+              <div class="tile-grid" id="custom-shortcuts-grid"></div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Player frames (one per open content tab) -->
+        <div id="player-root" class="player-root" hidden></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" hidden></div>
+
+  <!-- Embed error template (cloned in JS) -->
+  <template id="embed-error-tpl">
+    <div class="embed-error">
+      <h2>Couldn’t load inside PLAYROOM</h2>
+      <p class="embed-reason">This site blocks embedding or failed to load.</p>
+      <div class="embed-actions">
+        <button type="button" class="btn open-external">Open in new tab</button>
+        <button type="button" class="btn secondary close-tab">Close tab</button>
+      </div>
+    </div>
+  </template>
+
+  <audio id="bg-music" loop preload="none"></audio>
+  <audio id="sfx-click" preload="auto"></audio>
+
+  <script src="js/storage.js"></script>
+  <script src="js/tabs.js"></script>
+  <script src="js/launcher.js"></script>
+  <script src="js/library.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

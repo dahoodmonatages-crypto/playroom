@@ -1,0 +1,167 @@
+{
+  "apps": [
+    {
+      "id": "google-classroom",
+      "name": "Google Classroom",
+      "url": "https://classroom.google.com/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "google-docs",
+      "name": "Google Docs",
+      "url": "https://docs.google.com/document/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "google-slides",
+      "name": "Google Slides",
+      "url": "https://docs.google.com/presentation/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "google-sheets",
+      "name": "Google Sheets",
+      "url": "https://docs.google.com/spreadsheets/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "url": "https://drive.google.com/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "google-search",
+      "name": "Google Search",
+      "url": "https://www.google.com/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "url": "https://www.canva.com/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "quizlet",
+      "name": "Quizlet",
+      "url": "https://quizlet.com/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "khan-academy",
+      "name": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "desmos",
+      "name": "Desmos Graphing",
+      "url": "https://www.desmos.com/calculator",
+      "method": "iframe",
+      "category": "School"
+    },
+    {
+      "id": "desmos-geo",
+      "name": "Desmos Geometry",
+      "url": "https://www.desmos.com/geometry",
+      "method": "iframe",
+      "category": "School"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "url": "https://www.notion.so/",
+      "method": "external",
+      "category": "Productivity"
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "url": "https://www.wikipedia.org/",
+      "method": "iframe",
+      "category": "Reference"
+    },
+    {
+      "id": "translate",
+      "name": "Google Translate",
+      "url": "https://translate.google.com/",
+      "method": "external",
+      "category": "School"
+    },
+    {
+      "id": "photopea",
+      "name": "Photopea",
+      "url": "https://www.photopea.com/",
+      "method": "iframe",
+      "category": "Tools"
+    },
+    {
+      "id": "vscode-web",
+      "name": "VS Code Web",
+      "url": "https://vscode.dev/",
+      "method": "external",
+      "category": "Tools"
+    }
+  ],
+  "streaming": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "url": "https://www.youtube.com/",
+      "method": "external",
+      "category": "Streaming"
+    },
+    {
+      "id": "youtube-music",
+      "name": "YouTube Music",
+      "url": "https://music.youtube.com/",
+      "method": "external",
+      "category": "Streaming"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "url": "https://open.spotify.com/",
+      "method": "external",
+      "category": "Streaming"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "url": "https://www.twitch.tv/",
+      "method": "external",
+      "category": "Streaming"
+    },
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "url": "https://soundcloud.com/",
+      "method": "external",
+      "category": "Streaming"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "url": "https://www.netflix.com/",
+      "method": "external",
+      "category": "Streaming"
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "url": "https://www.disneyplus.com/",
+      "method": "external",
+      "category": "Streaming"
+    }
+  ]
+}

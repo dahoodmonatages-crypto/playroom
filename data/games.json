@@ -1,0 +1,1064 @@
+{
+  "games": [
+    {
+      "id": "2048",
+      "name": "2048",
+      "category": "Puzzle",
+      "url": "https://play2048.co/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "hextris",
+      "name": "Hextris",
+      "category": "Puzzle",
+      "url": "https://hextris.io/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "tetris-jstris",
+      "name": "Jstris",
+      "category": "Puzzle",
+      "url": "https://jstris.jezevec10.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "cookie-clicker",
+      "name": "Cookie Clicker",
+      "category": "Casual",
+      "url": "https://orteil.dashnet.org/cookieclicker/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "agar-io",
+      "name": "Agar.io",
+      "category": "Multiplayer",
+      "url": "https://agar.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "slither",
+      "name": "Slither.io",
+      "category": "Multiplayer",
+      "url": "https://slither.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "krunker",
+      "name": "Krunker.io",
+      "category": "Action",
+      "url": "https://krunker.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "shellshock",
+      "name": "Shell Shockers",
+      "category": "Action",
+      "url": "https://shellshock.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "1v1-lol",
+      "name": "1v1.LOL",
+      "category": "Action",
+      "url": "https://1v1.lol/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "bloxd",
+      "name": "Bloxd.io",
+      "category": "Adventure",
+      "url": "https://bloxd.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "chess-com",
+      "name": "Chess.com",
+      "category": "Strategy",
+      "url": "https://www.chess.com/play/online",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "lichess",
+      "name": "Lichess",
+      "category": "Strategy",
+      "url": "https://lichess.org/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "wordle-nytimes",
+      "name": "Wordle",
+      "category": "Puzzle",
+      "url": "https://www.nytimes.com/games/wordle/index.html",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "sudoku-sudoku",
+      "name": "Sudoku.com",
+      "category": "Puzzle",
+      "url": "https://sudoku.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "pacman-google",
+      "name": "Google Pac-Man Doodle",
+      "category": "Arcade",
+      "url": "https://www.google.com/logos/2010/pacman10-i.html",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "dino",
+      "name": "Chrome Dino (copy)",
+      "category": "Arcade",
+      "url": "https://chromedino.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "slope-game",
+      "name": "Slope (third-party host)",
+      "category": "Arcade",
+      "url": "https://slopegame.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "retro-bowl",
+      "name": "Retro Bowl (host may vary)",
+      "category": "Sports",
+      "url": "https://retrobowl.me/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "basketball-stars",
+      "name": "Basketball Stars",
+      "category": "Sports",
+      "url": "https://basketball-stars.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "madalin-stunt-cars",
+      "name": "Madalin Stunt Cars 2",
+      "category": "Racing",
+      "url": "https://madalinstuntcars2.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "drift-hunters",
+      "name": "Drift Hunters",
+      "category": "Racing",
+      "url": "https://drifthunters.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "moto-x3m",
+      "name": "Moto X3M",
+      "category": "Racing",
+      "url": "https://motox3m.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "geometry-dash-lite",
+      "name": "Geometry Dash (fan hosts vary)",
+      "category": "Arcade",
+      "url": "https://geometrydash.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "cut-the-rope",
+      "name": "Cut the Rope (official web if available)",
+      "category": "Puzzle",
+      "url": "https://www.cuttherope.net/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "solitaire-google",
+      "name": "Google Solitaire",
+      "category": "Casual",
+      "url": "https://www.google.com/logos/fnbx/solitaire/standalone.html",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "minesweeper-google",
+      "name": "Google Minesweeper",
+      "category": "Puzzle",
+      "url": "https://www.google.com/logos/fnbx/minesweeper/standalone.html",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "snake-google",
+      "name": "Google Snake",
+      "category": "Arcade",
+      "url": "https://www.google.com/fbx?fbx=snake_arcade",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "funny-shooter",
+      "name": "Funny Shooter 2",
+      "category": "Action",
+      "url": "https://funnyshooter.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "smash-karts",
+      "name": "Smash Karts",
+      "category": "Multiplayer",
+      "url": "https://smashkarts.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "surviv-io",
+      "name": "Surviv.io (legacy hosts vary)",
+      "category": "Multiplayer",
+      "url": "https://surviv.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "little-alchemy-2",
+      "name": "Little Alchemy 2",
+      "category": "Puzzle",
+      "url": "https://littlealchemy2.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "there-is-no-game",
+      "name": "There Is No Game (demo hosts vary)",
+      "category": "Adventure",
+      "url": "https://www.thereisnogame.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "webgl-fluid",
+      "name": "WebGL Fluid Simulation",
+      "category": "Casual",
+      "url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "asciitorium",
+      "name": "ASCII Aquarium",
+      "category": "Casual",
+      "url": "https://ascii.live/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "windows93",
+      "name": "Windows 93",
+      "category": "Casual",
+      "url": "https://www.windows93.net/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "classic-snake",
+      "name": "Playsnake.org",
+      "category": "Arcade",
+      "url": "https://playsnake.org/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "frogger-classic",
+      "name": "Frogger (archive-style hosts)",
+      "category": "Arcade",
+      "url": "https://www.freefrogger.org/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "pong-js",
+      "name": "Pong.js demos",
+      "category": "Arcade",
+      "url": "https://codepen.io/Tag3r/full/jObQjBM",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "flappy-bird-clone",
+      "name": "Flappy Bird (HTML5 clones)",
+      "category": "Arcade",
+      "url": "https://flappybird.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "tower-defense",
+      "name": "Kingdom Rush (official if web)",
+      "category": "Strategy",
+      "url": "https://www.kingdomrush.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "agar-mobile",
+      "name": "Mitosis / cell games",
+      "category": "Multiplayer",
+      "url": "https://cellcraft.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "paper-io",
+      "name": "Paper.io 2",
+      "category": "Multiplayer",
+      "url": "https://paper-io.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "hole-io",
+      "name": "Hole.io",
+      "category": "Multiplayer",
+      "url": "https://hole-io.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "tetris-official",
+      "name": "Tetris (EA / tetris.com)",
+      "category": "Puzzle",
+      "url": "https://tetris.com/play-tetris",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "mahjong",
+      "name": "Mahjong.com",
+      "category": "Puzzle",
+      "url": "https://mahjong.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "solitaire-online",
+      "name": "Solitr.com",
+      "category": "Casual",
+      "url": "https://www.solitr.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "freecell",
+      "name": "FreeCell",
+      "category": "Casual",
+      "url": "https://www.freecell-games.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "checkers",
+      "name": "Checkers (247)",
+      "category": "Strategy",
+      "url": "https://www.247checkers.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "connect4",
+      "name": "Connect 4 online",
+      "category": "Strategy",
+      "url": "https://connect4.games/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "tic-tac-toe",
+      "name": "Tic Tac Toe",
+      "category": "Casual",
+      "url": "https://playtictactoe.org/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "riddles",
+      "name": "Brain Bashers",
+      "category": "Puzzle",
+      "url": "https://www.brainbashers.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "geoguessr",
+      "name": "GeoGuessr",
+      "category": "Adventure",
+      "url": "https://www.geoguessr.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "skribbl",
+      "name": "Skribbl.io",
+      "category": "Multiplayer",
+      "url": "https://skribbl.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "gartic",
+      "name": "Gartic Phone",
+      "category": "Multiplayer",
+      "url": "https://garticphone.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "jackbox-party",
+      "name": "Jackbox.tv (player)",
+      "category": "Multiplayer",
+      "url": "https://jackbox.tv/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "agar-io2",
+      "name": "Diep.io",
+      "category": "Action",
+      "url": "https://diep.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "zombs-royale",
+      "name": "Zombs Royale",
+      "category": "Action",
+      "url": "https://zombsroyale.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "ev-io",
+      "name": "EV.io",
+      "category": "Action",
+      "url": "https://ev.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "lolbeans",
+      "name": "LOLBeans.io",
+      "category": "Multiplayer",
+      "url": "https://lolbeans.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "craft-mine",
+      "name": "CraftMine",
+      "category": "Adventure",
+      "url": "https://craftmine.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "slow-roads",
+      "name": "Slow Roads",
+      "category": "Racing",
+      "url": "https://slowroads.io/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "polytrack",
+      "name": "PolyTrack",
+      "category": "Racing",
+      "url": "https://www.polytrack.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "balatro-web",
+      "name": "Balatro (official store only)",
+      "category": "Strategy",
+      "url": "https://www.playbalatro.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "orbzy",
+      "name": "Orbiz",
+      "category": "Casual",
+      "url": "https://orbzy.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "stack-ball",
+      "name": "Stack Ball style hosts",
+      "category": "Arcade",
+      "url": "https://stackball.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "crossy-road",
+      "name": "Crossy Road (official apps)",
+      "category": "Arcade",
+      "url": "https://www.crossyroad.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "temple-run",
+      "name": "Temple Run (mobile stores)",
+      "category": "Adventure",
+      "url": "https://www.imangi.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "angry-birds",
+      "name": "Angry Birds (Rovio)",
+      "category": "Puzzle",
+      "url": "https://www.angrybirds.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "cut-rope-om",
+      "name": "Om Nom / Cut the Rope site",
+      "category": "Puzzle",
+      "url": "https://www.zeptolab.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "itch-embed-example",
+      "name": "itch.io Games (browse)",
+      "category": "Adventure",
+      "url": "https://itch.io/games/html5",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "poki",
+      "name": "Poki",
+      "category": "Casual",
+      "url": "https://poki.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "crazygames",
+      "name": "CrazyGames",
+      "category": "Casual",
+      "url": "https://www.crazygames.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "armor-games",
+      "name": "Armor Games",
+      "category": "Adventure",
+      "url": "https://armorgames.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "newgrounds",
+      "name": "Newgrounds",
+      "category": "Arcade",
+      "url": "https://www.newgrounds.com/games",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "coolmath",
+      "name": "Coolmath Games",
+      "category": "Puzzle",
+      "url": "https://www.coolmathgames.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "addicting",
+      "name": "Addicting Games",
+      "category": "Casual",
+      "url": "https://www.addictinggames.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "miniclip",
+      "name": "Miniclip",
+      "category": "Sports",
+      "url": "https://www.miniclip.com/games/en/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "y8",
+      "name": "Y8",
+      "category": "Arcade",
+      "url": "https://www.y8.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "kongregate",
+      "name": "Kongregate",
+      "category": "Adventure",
+      "url": "https://www.kongregate.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "io-games",
+      "name": "IO Games list",
+      "category": "Multiplayer",
+      "url": "https://iogames.space/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "js13k",
+      "name": "js13kGames",
+      "category": "Arcade",
+      "url": "https://js13kgames.com/games",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "css-dinner",
+      "name": "CSS Diner",
+      "category": "Puzzle",
+      "url": "https://flukeout.github.io/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "flexbox-froggy",
+      "name": "Flexbox Froggy",
+      "category": "Puzzle",
+      "url": "https://flexboxfroggy.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "grid-garden",
+      "name": "Grid Garden",
+      "category": "Puzzle",
+      "url": "https://cssgridgarden.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "type-racer",
+      "name": "TypeRacer",
+      "category": "Casual",
+      "url": "https://play.typeracer.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "monkeytype",
+      "name": "Monkeytype",
+      "category": "Casual",
+      "url": "https://monkeytype.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "agar-io-mobile2",
+      "name": "Wings.io",
+      "category": "Multiplayer",
+      "url": "https://wings.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "bonk-io",
+      "name": "Bonk.io",
+      "category": "Multiplayer",
+      "url": "https://bonk.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "tanki",
+      "name": "Tanki Online",
+      "category": "Action",
+      "url": "https://tankionline.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "war-brokers",
+      "name": "War Brokers",
+      "category": "Action",
+      "url": "https://warbrokers.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "venge-io",
+      "name": "Venge.io",
+      "category": "Action",
+      "url": "https://venge.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "basket-random",
+      "name": "Basket Random hosts",
+      "category": "Sports",
+      "url": "https://basketrandom.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "soccer-random",
+      "name": "Soccer Random hosts",
+      "category": "Sports",
+      "url": "https://soccerrandom.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "volley-random",
+      "name": "Volley Random hosts",
+      "category": "Sports",
+      "url": "https://volleyrandom.io/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "happy-wheels",
+      "name": "Happy Wheels (official)",
+      "category": "Arcade",
+      "url": "https://www.totaljerkface.com/happy_wheels.tjf",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "run-3",
+      "name": "Run 3",
+      "category": "Arcade",
+      "url": "https://www.coolmathgames.com/0-run-3",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "fireboy-watergirl",
+      "name": "Fireboy & Watergirl portals",
+      "category": "Puzzle",
+      "url": "https://www.coolmathgames.com/0-fireboy-and-watergirl-in-the-forest-temple",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "among-us-web",
+      "name": "Among Us (official)",
+      "category": "Multiplayer",
+      "url": "https://www.innersloth.com/games/among-us/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "category": "Adventure",
+      "url": "https://www.roblox.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "minecraft-classic",
+      "name": "Minecraft Classic",
+      "category": "Adventure",
+      "url": "https://classic.minecraft.net/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "sandboxels",
+      "name": "Sandboxels",
+      "category": "Casual",
+      "url": "https://sandboxels.r74n.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "orbit-simulator",
+      "name": "Orbit Simulator",
+      "category": "Strategy",
+      "url": "https://orbit.medleyweb.com/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "neal-fun",
+      "name": "Neal.fun",
+      "category": "Casual",
+      "url": "https://neal.fun/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": true
+    },
+    {
+      "id": "human-benchmark",
+      "name": "Human Benchmark",
+      "category": "Casual",
+      "url": "https://humanbenchmark.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "aimbooster",
+      "name": "Aimbooster",
+      "category": "Action",
+      "url": "https://www.aimbooster.com/",
+      "method": "iframe",
+      "icon": "",
+      "status": "embed-try",
+      "fullscreen": true
+    },
+    {
+      "id": "osu-web",
+      "name": "osu! (client required)",
+      "category": "Arcade",
+      "url": "https://osu.ppy.sh/",
+      "method": "external",
+      "icon": "",
+      "status": "external",
+      "fullscreen": false
+    }
+  ]
+}
